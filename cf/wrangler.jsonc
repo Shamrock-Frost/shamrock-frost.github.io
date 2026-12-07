@@ -1,0 +1,18 @@
+// brendan.phd: a Worker with static assets. cf/deploy.nu (`nix run .#deploy`) stages the
+// published files into cf/dist, then runs wrangler. worker.js runs first on every request,
+// only to send www.brendan.phd to the bare domain.
+{
+  "name": "brendan-phd",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  "account_id": "586ce1717530e742cd4f18ba59396af5",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  },
+  "workers_dev": true,
+  "observability": { "enabled": false }
+}

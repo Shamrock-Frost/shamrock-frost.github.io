@@ -75,6 +75,19 @@
             install -m 0644 ${spectraNotes pkgs}/Spectra.pdf pdfs/Spectra.pdf
           '');
         };
+        # Publish to Cloudflare: cf/deploy.nu stages the committed files and runs wrangler.
+        deploy = {
+          type = "app";
+          program = toString (pkgs.writeShellScript "deploy-site" ''
+            set -euo pipefail
+            if [ ! -f cf/deploy.nu ]; then
+              echo "run this from the root of the website repository" >&2
+              exit 1
+            fi
+            export PATH=${pkgs.lib.makeBinPath [ pkgs.wrangler pkgs.git ]}:$PATH
+            exec ${pkgs.nushell}/bin/nu cf/deploy.nu "$@"
+          '');
+        };
       });
 
       checks = forAllSystems (pkgs: {
