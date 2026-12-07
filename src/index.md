@@ -2,7 +2,9 @@
 title: Brendan Murphy
 subtitle: PhD Student, Mathematics, University of Utah
 contact: "<bsmurphy@math.utah.edu> · [GitHub](https://github.com/Shamrock-Frost)"
-headshot: /public/img/headshot.jpg
+headshot: /public/img/headshot-small.jpg
+lang: en
+description: Brendan Murphy, PhD student in mathematics at the University of Utah. Commutative algebra, homotopy theory, and formalized mathematics in Lean.
 ...
 
 # Bio
@@ -27,7 +29,7 @@ I also formalize mathematics in the Lean proof assistant; logic and programming 
 [Worksheet](https://kschwede.github.io/utahleanseminar/Worksheets/FirstFunctions.lean)
 
 * Formalizing the Brouwer fixed point theorem in Lean, BIRS workshop 23w5124.
-![](/videos/BFT_talk.mp4)
+![](/videos/BFT_talk.mp4){preload=none}
 [Slides](/pdfs/BFT_Talk.pdf)
 
 * The Lean theorem prover and formal mathematics, BIKES, 2023.
