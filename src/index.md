@@ -29,7 +29,7 @@ I also formalize mathematics in the Lean proof assistant; logic and programming 
 [Worksheet](https://kschwede.github.io/utahleanseminar/Worksheets/FirstFunctions.lean)
 
 * Formalizing the Brouwer fixed point theorem in Lean, BIRS workshop 23w5124.
-![](/videos/BFT_talk.mp4){preload=none}
+![](https://media.brendan.phd/BFT_talk.mp4){preload=none}
 [Slides](/pdfs/BFT_Talk.pdf)
 
 * The Lean theorem prover and formal mathematics, BIKES, 2023.

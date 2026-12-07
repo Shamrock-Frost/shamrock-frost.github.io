@@ -5,11 +5,15 @@
 # The published files are the committed ones in `published` below, copied into cf/dist; the
 # sources (src/, notes/, the flake) stay out. index.html must be current: run `nix run .#build`
 # and commit first, and `nix flake check` says if you forgot.
+#
+# The BFT talk video (48 MB) is over Workers' 25 MiB file limit, so it lives in the R2 bucket
+# brendan-phd-media, served at https://media.brendan.phd/; videos/ keeps the source copy, and
+# _redirects sends the old /videos/ address there.
 
 const here = path self .
 const root = path self ..
 
-const published = [index.html public pdfs lean BIKES style.css GMail.png GitHub.png LinkedIn.png]
+const published = [index.html _redirects public pdfs lean BIKES style.css GMail.png GitHub.png LinkedIn.png]
 
 def main [--dry-run] {
   let dirty = (^git -C $root status --porcelain -- ...$published | str trim)

@@ -14,7 +14,8 @@
     "not_found_handling": "none"
   },
   "routes": [
-    { "pattern": "preview.brendan.phd", "custom_domain": true }
+    { "pattern": "brendan.phd", "custom_domain": true },
+    { "pattern": "www.brendan.phd", "custom_domain": true }
   ],
   "workers_dev": false,
   "observability": { "enabled": false }
