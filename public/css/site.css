@@ -1,0 +1,108 @@
+/* Small changes on top of theme.css (jez/pandoc-markdown-css-theme), which
+ * stays stock so it can be updated. Loaded after it, so these rules win. */
+
+:root {
+  --font-family-prose: Charter, "Bitstream Charter", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-family-heading: var(--font-family-prose);
+  --color-text: #22262b;
+  --color-link: #2a5d8f;
+  --color-accent: #8c2f39;
+  --color-rule: #e3ded6;
+  --heading-font-weight: 600;
+}
+
+body {
+  background: #fdfcfa;
+}
+
+/* The header: name, position and contact on the left, the photo beside them. */
+header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  column-gap: calc(1.5 * var(--line-height));
+  align-items: center;
+  padding-bottom: var(--line-height);
+  border-bottom: 1px solid var(--color-rule);
+}
+
+header .headshot {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  object-position: 50% 45%;
+  border-radius: 50%;
+  margin-top: var(--line-height);
+}
+
+header h1.title {
+  grid-column: 1;
+  margin-bottom: calc(0.25 * var(--line-height));
+  letter-spacing: -0.01em;
+}
+
+header blockquote.metadata {
+  grid-column: 1;
+  align-self: start;
+  border-left: none;
+  padding-left: 0;
+  margin: 0;
+  font-style: normal;
+  color: var(--color-text-secondary);
+}
+
+header .subtitle,
+header .contact {
+  margin: 0;
+}
+
+/* Section headings: smaller than the theme's, with the accent colour. */
+h1:not(.title) {
+  font-size: 1.6rem;
+  color: var(--color-accent);
+}
+
+a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+/* The lists are loose (a blank line between items), which the theme spaces
+ * a full line apart; half a line reads as one list. */
+main li > p {
+  margin: 0;
+}
+main li + li {
+  margin-top: calc(0.5 * var(--line-height));
+}
+
+video {
+  max-width: 100%;
+  border-radius: 4px;
+}
+
+/* The theme caps the side contents at the window's height and scrolls it,
+ * which shows a scroll bar even when it fits. Let it be its own height. */
+nav#TOC {
+  max-height: none;
+  overflow-y: visible;
+}
+
+nav#TOC strong {
+  color: var(--color-accent);
+}
+
+/* On a phone the photo sits above the name. */
+@media (max-width: 600px) {
+  header {
+    grid-template-columns: 1fr;
+  }
+  header .headshot {
+    grid-column: 1;
+    grid-row: auto;
+    width: 112px;
+    height: 112px;
+  }
+}

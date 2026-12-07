@@ -1,11 +1,9 @@
 ---
-    title: Brendan Murphy
+title: Brendan Murphy
+subtitle: PhD Student, Mathematics, University of Utah
+contact: "<bsmurphy@math.utah.edu> · [GitHub](https://github.com/Shamrock-Frost)"
+headshot: /public/img/headshot.jpg
 ...
-
-![](/public/img/headshot.jpg "Brendan Murphy's Headshot"){ width=50%}
-
-PhD Student, Mathematics, University of Utah
-<bsmurphy@math.utah.edu> · [GitHub](https://github.com/Shamrock-Frost)
 
 # Bio
 
@@ -22,7 +20,7 @@ I also formalize mathematics in the Lean proof assistant; logic and programming 
 # Talks
 
 * Analysis and calculus in Mathlib, Utah Lean Seminar, September 2026.
-[Worksheet](https://kschwede.github.io/utahleanseminar/Worksheets/AnalysisWorksheet.lean)
+[Worksheet](https://kschwede.github.io/utahleanseminar/Worksheets/AnalysisWorksheet.lean) ·
 [Solutions](/lean/AnalysisSolutions.lean)
 
 * Introduction and first functions (with Brian Nugent), Utah Lean Seminar, September 2026.

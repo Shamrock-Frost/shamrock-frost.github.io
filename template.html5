@@ -34,10 +34,16 @@ $include-before$
 $endfor$
 
 <header>
+$if(headshot)$
+<img class="headshot" src="$headshot$" alt="$pagetitle$" />
+$endif$
 <h1 class="title">$title$</h1>
 <blockquote class="metadata">
 $if(subtitle)$
 <p class="subtitle">$subtitle$</p>
+$endif$
+$if(contact)$
+<p class="contact">$contact$</p>
 $endif$
 $if(author)$
 <p class="author">

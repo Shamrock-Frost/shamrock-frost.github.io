@@ -24,6 +24,7 @@
           --template="$template" \
           --css=public/css/theme.css \
           --css=public/css/skylighting-solarized-theme.css \
+          --css=public/css/site.css \
           --toc \
           --output $out/index.html \
           "$src"
