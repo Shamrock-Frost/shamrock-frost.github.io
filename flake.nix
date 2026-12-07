@@ -8,8 +8,8 @@
       systems = [ "x86_64-linux" "aarch64-linux" "x86_64-darwin" "aarch64-darwin" ];
       forAllSystems = f: nixpkgs.lib.genAttrs systems (system: f nixpkgs.legacyPackages.${system});
 
-      # The homepage, rendered from src/index.md. GitHub Pages serves the
-      # committed index.html, so `nix run .#build` copies this into the
+      # The homepage, rendered from src/index.md. `nix run .#deploy` publishes
+      # the committed index.html, so `nix run .#build` copies this into the
       # worktree and `nix flake check` fails when the two disagree.
       homepage = pkgs: pkgs.runCommand "brendan-phd-index" {
         nativeBuildInputs = [ pkgs.pandoc ];
